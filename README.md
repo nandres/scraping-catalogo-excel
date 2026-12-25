@@ -26,10 +26,10 @@ pip install -r requirements.txt
 python scraper.py
 ```
 
-Tarda varios minutos, porque visita más de 1000 páginas con pausas. El CI comprueba que el script cargue con sus dependencias, sin consultar el sitio.
+Tarda varios minutos, porque visita más de 1000 páginas con pausas. El CI prueba el lector sin red y compara los 1.000 registros de la muestra en Excel y CSV, incluidos precios y códigos. Para repetirlo localmente, instalá también `openpyxl` y ejecutá `python -m unittest -v`.
 
 ## Licencia
 
 Software propietario: ver [LICENSE](LICENSE).
 
-Hecho por **Marcos Arellano** · [marcos-arellano.vercel.app](https://marcos-arellano.vercel.app)
+Hecho por **Marcos Arellano** · [marcosarellano.vercel.app](https://marcosarellano.vercel.app)
